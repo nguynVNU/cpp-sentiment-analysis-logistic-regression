@@ -97,6 +97,6 @@ Thay vì sử dụng phương pháp Bag-of-Words đơn thuần, dự án áp d�
 * **Loss Function:** Log-Loss (Implicitly minimized via gradient update).
 
 ## 📝 Author
-* **Họ và tên:** [Điền Tên Bạn]
-* **Mã sinh viên:** [Điền MSSV]
+* **Họ và tên:** Trần Hoàng Nguyên
+* **Mã sinh viên:** 24022421
 * **Môn học:** Học máy (Machine Learning)
