@@ -36,7 +36,7 @@ Dự án tập trung vào tối ưu hóa bộ nhớ và tốc độ xử lý đ�
 │   └── main.cpp
 └── README.md
 
-```markdown
+```
 ## 🛠 Yêu cầu hệ thống (Prerequisites)
 
 * Trình biên dịch C++ (G++, Clang, hoặc MSVC) hỗ trợ chuẩn C++17 trở lên.
@@ -51,14 +51,15 @@ Mở terminal tại thư mục gốc của dự án và chạy lệnh sau:
 
 ```bash
 g++ -O3 -I include src/main.cpp src/DataLoader.cpp src/Vocabulary.cpp src/LogisticRegression.cpp src/Utils.cpp -o main
+```
 ### 2. Chạy chương trình
-```bash
+```
 # Windows
 .\main.exe
 
 # Linux/MacOS
 ./main
-
+```
 1.  **Train model mới (Option 1):
     * Chương trình sẽ quét dữ liệu để xây dựng từ điển (Vocabulary).
     * Sau đó thực hiện huấn luyện (Training) và lưu model vào thư mục `models/`.
