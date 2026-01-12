@@ -1,0 +1,16 @@
+# Bỏ qua file thực thi (Windows/Linux)
+*.exe
+*.o
+main
+
+# Bỏ qua thư mục dữ liệu (QUÁ NẶNG - GitHub sẽ báo lỗi nếu up cái này)
+data/
+
+# Bỏ qua file model binary (Nếu > 100MB thì phải bỏ qua)
+models/*.bin
+
+# Bỏ qua cài đặt của VS Code
+.vscode/
+
+# Bỏ qua các file tạm thời khác
+*.DS_Store
