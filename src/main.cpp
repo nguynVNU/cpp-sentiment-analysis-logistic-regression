@@ -134,17 +134,14 @@ int main() {
         std::cout << "TP: " << TP << " | FN: " << FN << std::endl;
         std::cout << "FP: " << FP << " | TN: " << TN << std::endl;
         double accuracy = (double)correct / total * 100.0;
-        // --- BẢNG KẾT QUẢ ĐỂ CHỤP ẢNH BÁO CÁO ---
-        std::cout << "\n==============================================" << std::endl;
-        std::cout << "       KET QUA THUC NGHIEM (REPORT DATA)      " << std::endl;
-        std::cout << "==============================================" << std::endl;
-        std::cout << std::fixed << std::setprecision(2); // Làm tròn 2 số thập phân
-        std::cout << "1. So luong mau Train   : " << 1000000 << " mau" << std::endl;
-        std::cout << "2. So luong mau Test    : " << total << " mau" << std::endl;
-        std::cout << "3. Thoi gian huan luyen : " << trainingTime << " giay (" << trainingTime/60.0 << " phut)" << std::endl;
-        std::cout << "4. Do chinh xac (ACC)   : " << accuracy << " %" << std::endl;
-        std::cout << "5. RAM tieu thu (Est.)  : ~" << ramUsage << " MB (Sieu nhe!)" << std::endl;
-        std::cout << "==============================================" << std::endl;
+
+        std::cout << "KET QUA THUC NGHIEM:" << std::endl;
+        std::cout << std::fixed << std::setprecision(2);
+        std::cout << "So luong mau Train   : " << 1000000 << " mau" << std::endl;
+        std::cout << "So luong mau Test    : " << total << " mau" << std::endl;
+        std::cout << "Thoi gian huan luyen : " << trainingTime << " giay (" << trainingTime/60.0 << " phut)" << std::endl;
+        std::cout << "Do chinh xac (ACC)   : " << accuracy << " %" << std::endl;
+        std::cout << "RAM tieu thu (Est.)  : ~" << ramUsage << " MB (Sieu nhe!)" << std::endl;
     }
 
     std::cout << "\nTest 1 cmt bat ky" << std::endl;

@@ -4,7 +4,7 @@ Dự án triển khai thuật toán **Logistic Regression** from scratch bằng 
 
 Dự án tập trung vào tối ưu hóa bộ nhớ và tốc độ xử lý để có thể huấn luyện trên hàng triệu dòng dữ liệu văn bản ngay trên máy tính cá nhân.
 
-## 🚀 Tính năng nổi bật (Key Features)
+## Tính năng nổi bật (Key Features)
 
 * **High Performance:** Viết hoàn toàn bằng C++ với cờ tối ưu hóa `-O3`.
 * **Memory Efficiency:**
@@ -16,7 +16,7 @@ Dự án tập trung vào tối ưu hóa bộ nhớ và tốc độ xử lý đ�
     * Logistic Regression với Stochastic Gradient Descent (SGD).
 * **Model Persistence:** Hỗ trợ lưu và load mô hình (weights & bias) dưới dạng binary.
 
-## 📂 Cấu trúc dự án (Project Structure)
+## Cấu trúc dự án (Project Structure)
 
 ```text
 ├── data/                   # Chứa file dữ liệu (train.ft.txt, test.ft.txt)
@@ -37,14 +37,14 @@ Dự án tập trung vào tối ưu hóa bộ nhớ và tốc độ xử lý đ�
 └── README.md
 
 ```
-## 🛠 Yêu cầu hệ thống (Prerequisites)
+## Yêu cầu hệ thống (Prerequisites)
 
 * Trình biên dịch C++ (G++, Clang, hoặc MSVC) hỗ trợ chuẩn C++17 trở lên.
 * Bộ dữ liệu Amazon Reviews (định dạng FastText).
     * File train: `train.ft.txt`
     * File test: `test.ft.txt`
 
-## ⚙️ Hướng dẫn cài đặt & Chạy (Build & Run)
+## Hướng dẫn cài đặt & Chạy (Build & Run)
 
 ### 1. Biên dịch (Compile)
 Mở terminal tại thư mục gốc của dự án và chạy lệnh sau:
@@ -73,7 +73,7 @@ Sau khi Train hoặc Load xong, bạn có thể nhập trực tiếp một câu 
 * Ví dụ: *"This product is amazing!"* -> **Tích cực**
 * Ví dụ: *"Waste of money, do not buy."* -> **Tiêu cực**
 
-## 🧠 Chi tiết kỹ thuật (Technical Details)
+## Chi tiết kỹ thuật (Technical Details)
 
 ### 1. Advanced Preprocessing (Tiền xử lý nâng cao)
 Quy trình làm sạch dữ liệu được nâng cấp với các kỹ thuật NLP:
@@ -96,7 +96,7 @@ Thay vì sử dụng phương pháp Bag-of-Words đơn thuần, dự án áp d�
 * **Optimization:** Stochastic Gradient Descent (SGD).
 * **Loss Function:** Log-Loss (Implicitly minimized via gradient update).
 
-## 📝 Author
+## Tác giả
 * **Họ và tên:** Trần Hoàng Nguyên
 * **Mã sinh viên:** 24022421
 * **Môn học:** Học máy (Machine Learning)
